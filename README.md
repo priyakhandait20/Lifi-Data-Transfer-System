@@ -48,6 +48,13 @@ The transmitter converts the input audio signal into variations in LED light int
 
 ---
 
+## System Block Diagram
+
+![LiFi System Block Diagram]
+<img width="528" height="419" alt="Block diagram" src="https://github.com/user-attachments/assets/74566424-c9e6-4693-8604-00b4821b4ef2" />
+
+---
+
 ## 🔧 Hardware Components
 
 | Component          | Function                              |
@@ -90,6 +97,11 @@ Since the received signal is weak, it is amplified using an LM741 operational am
 ### 4. Output
 
 The amplified signal is supplied to a speaker, which converts the recovered electrical signal back into audible audio.
+
+---
+
+## Circuit Diagram
+<img width="549" height="419" alt="Circuit diagram" src="https://github.com/user-attachments/assets/1bfef076-d86a-47ee-9a2e-b6e0fbf45818" />
 
 ---
 
