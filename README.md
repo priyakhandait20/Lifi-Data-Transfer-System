@@ -129,7 +129,8 @@ The transmitted and received signals were observed using a Digital Storage Oscil
 
 The transmitted waveform and reconstructed received waveform showed successful transfer through the optical channel. The received signal exhibited some amplitude reduction, noise and waveform smoothing due to factors including optical attenuation, photodiode sensitivity, ambient light and the amplification stage.
 
-> **DSO waveform image will be added here.**
+> **<img width="276" height="167" alt="image" src="https://github.com/user-attachments/assets/b8104873-fad4-4069-8dd1-e34106b8b752" />
+**
 
 ---
 
